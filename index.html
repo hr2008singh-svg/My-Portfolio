@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshit | Frontend Developer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+    <!-- Full Screen Loading Overlay -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-logo gradient-text">Harshitcodes</span>
+            <p class="loader-text">Loading...</p>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo gradient-text">Harshitcodes</a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#collaborations" class="nav-link">Social Media</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- GitHub & Instagram (hidden on mobile, visible on desktop) -->
+                <div class="social-links-nav hidden-md">
+                    <a href="https://github.com/hr2008singh-svg" target="_blank" class="icon-link" aria-label="GitHub">
+                        <i class="devicon-github-original"></i>
+                    </a>
+                    <!-- Using SVG for Instagram as devicon might not have it -->
+                    <a href="https://www.instagram.com/harshitcodes5/" target="_blank" class="icon-link" aria-label="Instagram">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="separator hidden-md"></div>
+
+                <div class="theme-switcher">
+                    <button class="theme-btn dark-btn" data-theme-value="dark" title="Dark"></button>
+                    <button class="theme-btn light-btn" data-theme-value="light" title="Light"></button>
+                    <button class="theme-btn pink-btn" data-theme-value="pink" title="Pink"></button>
+                </div>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#about" class="mobile-link">About</a>
+                <a href="#projects" class="mobile-link">Projects</a>
+                <a href="#collaborations" class="mobile-link">Social Media</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+                <div class="mobile-socials">
+                    <a href="https://github.com/hr2008singh-svg" target="_blank" class="icon-link"><i class="devicon-github-original"></i></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <!-- Animated Blobs -->
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+
+            <div class="container relative z-10 hero-inner">
+                <h1 class="hero-title reveal"><span class="gradient-text gradient-animated">Hi, I'm Harshit</span></h1>
+                <h2 class="hero-subtitle reveal delay-1">Building modern web experiences.</h2>
+                <p class="hero-description reveal delay-2">
+                    Beginner in Frontend developer and tech content creater Building modern web experiences and sharing my journey
+                </p>
+                <div class="hero-buttons reveal delay-3">
+                    <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                    <a href="#projects" class="btn btn-outline">View Projects</a>
+                </div>
+
+                <div class="stats-grid reveal delay-4">
+                    <div class="stat-card">
+                        <h3 class="stat-number gradient-text">1</h3>
+                        <p class="stat-label">Months Experience</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number gradient-text">2</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number gradient-text">1</h3>
+                        <p class="stat-label">Contributions</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator reveal delay-5">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">My Journey</span></h2>
+                    <p class="section-subtitle">From childhood curiosity to professional growth</p>
+                </div>
+
+                <div class="timeline reveal delay-1">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <h3>Beginning</h3>
+                            <p>Started creating my first websites with HTML templates and my passion for software began here.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <h3>Learning</h3>
+                            <p>Focused on frontend development, diving deep into HTML, CSS, and vanilla JavaScript to build solid fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content card">
+                            <h3>First Projects</h3>
+                            <p>Completed projects of making clones of different websites to improve my skills of HTML and CSS.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header reveal mt-large">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">Technologies</span></h2>
+                    <p class="section-subtitle">Tools and technologies I use to bring ideas to life</p>
+                </div>
+
+                <div class="tech-grid reveal delay-1">
+                    <div class="tech-card card">
+                        <i class="devicon-html5-plain colored tech-icon"></i>
+                        <span class="tech-tooltip">HTML5</span>
+                    </div>
+                    <div class="tech-card card">
+                        <i class="devicon-css3-plain colored tech-icon"></i>
+                        <span class="tech-tooltip">CSS3</span>
+                    </div>
+                    <div class="tech-card card">
+                        <i class="devicon-vscode-plain colored tech-icon"></i>
+                        <span class="tech-tooltip">VS Code</span>
+                    </div>
+                    <div class="tech-card card">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="currentColor" style="color: #d97757; width: 2.5rem; height: 2.5rem;">
+                            <path d="M11.5 2.5L12.5 8L18 9L12.5 10L11.5 15.5L10.5 10L5 9L10.5 8L11.5 2.5ZM6.5 14L7 16.5L9.5 17L7 17.5L6.5 20L6 17.5L3.5 17L6 16.5L6.5 14Z"></path>
+                        </svg>
+                        <span class="tech-tooltip">Claude</span>
+                    </div>
+                    <div class="tech-card card">
+                        <svg class="tech-icon" viewBox="0 0 24 24" fill="currentColor" style="color: #8b5cf6; width: 2.5rem; height: 2.5rem;">
+                            <path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"></path>
+                        </svg>
+                        <span class="tech-tooltip">Anti-Gravity</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collaborations Section -->
+        <section id="collaborations" class="section collaborations">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">Clones I've Built</span></h2>
+                    <p class="section-subtitle">Showcasing responsive website clones I've developed.</p>
+                </div>
+            </div>
+            
+            <div class="marquee-wrapper reveal delay-1">
+                <div class="marquee-fade-left"></div>
+                <div class="marquee-fade-right"></div>
+                <div class="marquee">
+                    <div class="marquee-content">
+                        <!-- Brand Items -->
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <!-- Duplicated for seamless scrolling -->
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                        <div class="brand-item card"><span class="brand-name">Apple.in</span></div>
+                        <div class="brand-item card"><span class="brand-name">TCS.com</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">Featured Projects</span></h2>
+                    <p class="section-subtitle">A selection of projects I've worked on</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card card reveal">
+                        <div class="project-image-container">
+                            <div class="project-placeholder" style="background-image: url('apple-clone.png'); background-position: top;"></div>
+                            <span class="featured-badge">Featured</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Apple.in Clone</h3>
+                            <p class="project-desc">A fully responsive clone of the Apple.in website showcasing pixel-perfect UI, animations, and modern web design.</p>
+                            <div class="project-tags">
+                                <span class="tag"><i class="devicon-html5-plain"></i> HTML</span>
+                                <span class="tag"><i class="devicon-css3-plain"></i> CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/hr2008singh-svg" target="_blank" class="btn btn-outline small"><i class="devicon-github-original"></i> GitHub</a>
+                                <a href="#" class="btn btn-primary small">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card card reveal delay-1">
+                        <div class="project-image-container">
+                            <div class="project-placeholder" style="background-image: url('tcs-clone.jpg'); background-position: top;"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">TCS.com Clone</h3>
+                            <p class="project-desc">A detailed clone of the Tata Consultancy Services website, demonstrating complex layouts and professional corporate styling.</p>
+                            <div class="project-tags">
+                                <span class="tag"><i class="devicon-html5-plain"></i> HTML</span>
+                                <span class="tag"><i class="devicon-css3-plain"></i> CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/hr2008singh-svg" target="_blank" class="btn btn-outline small"><i class="devicon-github-original"></i> GitHub</a>
+                                <a href="#" class="btn btn-primary small">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Section -->
+        <section id="social" class="section social">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">Connect With Me</span></h2>
+                    <p class="section-subtitle">Follow me on social media to see my latest projects and tech insights.</p>
+                </div>
+
+                <div class="social-grid">
+                    <!-- Instagram Card -->
+                    <div class="social-card card reveal">
+                        <div class="social-card-glow instagram-glow"></div>
+                        <div class="social-profile">
+                            <div class="social-avatar instagram-avatar">
+                                <svg class="w-8 h-8 text-pink-500" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                                </svg>
+                            </div>
+                            <div class="social-info">
+                                <span class="handle">@harshitcodes5</span>
+                                <div class="social-stats">
+                                    <div><strong>2</strong> posts</div>
+                                    <div><strong>7</strong> followers</div>
+                                </div>
+                                <a href="https://www.instagram.com/harshitcodes5/" target="_blank" class="btn btn-primary small">Follow</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn Card -->
+                    <div class="social-card card reveal delay-1">
+                        <div class="social-card-glow linkedin-glow"></div>
+                        <div class="social-profile">
+                            <div class="social-avatar linkedin-avatar">
+                                <i class="devicon-linkedin-plain text-3xl"></i>
+                            </div>
+                            <div class="social-info">
+                                <span class="handle">Harshit Singh</span>
+                                <div class="social-stats">
+                                    <div><strong>500+</strong> connections</div>
+                                </div>
+                                <a href="https://www.linkedin.com/in/harshit-singh-b809ab37b/" target="_blank" class="btn btn-primary small">Connect</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- GitHub Card -->
+                    <div class="social-card card reveal delay-2">
+                        <div class="social-card-glow github-glow"></div>
+                        <div class="social-profile">
+                            <div class="social-avatar github-avatar">
+                                <i class="devicon-github-original text-3xl"></i>
+                            </div>
+                            <div class="social-info">
+                                <span class="handle">hr2008singh-svg</span>
+                                <div class="social-stats">
+                                    <div><strong>0</strong> followers</div>
+                                    <div><strong>2</strong> repos</div>
+                                </div>
+                                <a href="https://github.com/hr2008singh-svg" target="_blank" class="btn btn-outline small">View Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact relative">
+            <div class="blob contact-blob-1"></div>
+            <div class="blob contact-blob-2"></div>
+            
+            <div class="container relative z-10">
+                <div class="section-header reveal">
+                    <h2 class="section-title"><span class="gradient-text gradient-animated">Get in Touch</span></h2>
+                    <p class="section-subtitle">Have a project in mind or want to collaborate? I'd love to hear from you!</p>
+                </div>
+
+                <div class="contact-wrapper reveal delay-1">
+                    <div class="contact-card card">
+                        <form class="contact-form" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <input type="text" class="form-input" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-input" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-input" rows="4" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="gradient-text font-bold">Harshitcodes</span>
+                <span class="copyright">© 2026 All rights reserved.</span>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/hr2008singh-svg" target="_blank" class="icon-link"><i class="devicon-github-original"></i></a>
+                <a href="https://www.linkedin.com/in/harshit-singh-b809ab37b/" target="_blank" class="icon-link"><i class="devicon-linkedin-plain"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cursor Follower -->
+    <div id="cursor-follower" class="butterfly-container">
+        <div class="butterfly">
+            <div class="wing left-wing"></div>
+            <div class="wing right-wing"></div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
